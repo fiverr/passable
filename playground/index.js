@@ -1,7 +1,7 @@
 const passable = require('../dist/Passable');
 const enforce = passable.enforce;
 
-console.log('Playground. Lets play!');
+console.log('Playground. Let\'s play!');
 console.log(`passable version: ${passable.VERSION}`);
 
 passable('TestForm', (test) => {
