@@ -11,7 +11,7 @@ you can try passable in your console.`);
     console.log(`You can try:
 
     const data = {
-        useanme: 'example'
+        username: 'example'
     };
 
     passable('FormName', () => {
